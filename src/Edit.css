@@ -1,0 +1,13 @@
+button{
+    border: none;
+    color: rgb(199, 37, 37);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    background-color: rgb(83, 207, 83);
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+
+}
